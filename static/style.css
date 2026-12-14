@@ -9,6 +9,7 @@ h1 {
     padding: 20px;
     font-size: 60px;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: white;
 }
 
 nav {
@@ -17,4 +18,15 @@ nav {
     position: fixed;
     width: 100%;
     font-size: 30px;
+}
+p {
+    color: white;
+
+
+}
+body {
+    background-image: url(img/bg-padrao.jpg);
+
+
+
 }
