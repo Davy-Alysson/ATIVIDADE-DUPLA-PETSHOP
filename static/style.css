@@ -19,11 +19,22 @@ h2{
 nav {
     display: flex;
     justify-content: center;
-    text-decoration: none;
     gap:40px;
+    color: black;
     position: fixed;
     width: 100%;
     font-size: 40px;
+
+}
+
+nav a{
+    text-decoration: none;
+    color:black;
+}
+nav a:hover{
+    text-decoration: none;
+    color:rgb(250, 195, 43);
+    border: 40px;
 }
 p {
     color: black;
@@ -37,4 +48,9 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
+}
+
+.logo {
+    display: block;
+    margin: 0 auto;
 }
