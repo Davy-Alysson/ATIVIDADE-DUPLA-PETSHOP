@@ -41,8 +41,12 @@ p {
     text-align: center;
 
 
+
 }
+
+
 body {
+
     background-image: url(../static/img/as.avif);
     background-size: cover;
     background-position: center;
