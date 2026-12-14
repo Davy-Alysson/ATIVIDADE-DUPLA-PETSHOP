@@ -25,7 +25,11 @@ p {
 
 }
 body {
-    background-image: url(img/bg-padrao.jpg);
+    background-image: url(../static/img/as.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
 
 
 
