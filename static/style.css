@@ -34,11 +34,13 @@ nav a{
 nav a:hover{
     text-decoration: none;
     color:rgb(250, 195, 43);
-    border: 40px;
+    border: 2px solid;
+    border-radius: 6px;
 }
 p {
     color: black;
     text-align: center;
+    padding: 90px;
 
 
 }
